@@ -4,5 +4,6 @@ dist-ssr
 .env
 .env.local
 *.local
+debug.log
 .DS_Store
 Thumbs.db
