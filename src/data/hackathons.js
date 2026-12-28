@@ -40,10 +40,17 @@ export const competitiveMilestones = [
 export const participationEvents = [
   {
     id: 'ieee-buildbeecon',
-    event: 'IEEE BuildBeecon',
+    event: 'IEEE BuildBeacon (Technozova 6.0)',
+    role: 'Participant · Team Axis',
+    date: 'Jan 20–21, 2026',
+    note: '24-hour hybrid hackathon by IEEE Jamia Hamdard Student Branch — built DonorX.',
+  },
+  {
+    id: 'gdg-hackfest',
+    event: 'HackFest 2025 (GDG Cloud New Delhi × Agora)',
     role: 'Participant',
-    date: 'Jan 2026',
-    note: 'Competitive hackathon build sprint.',
+    date: 'Nov 14–15, 2025',
+    note: '24-hour global online hackathon organized by GDG Cloud New Delhi.',
   },
   {
     id: 'openai-nxtwave-buildathon',
@@ -53,24 +60,10 @@ export const participationEvents = [
     note: 'Applied AI buildathon across the NxtWave community.',
   },
   {
-    id: 'gdg-hackfest',
-    event: 'GDG HackFest (New Delhi)',
-    role: 'Participant',
-    date: 'Date TBD',
-    note: 'Developer hackathon hosted by Google Developer Group New Delhi.',
-  },
-  {
     id: 'hackjmi',
     event: 'HackJMI (Jamia Millia Islamia)',
     role: 'Participant',
-    date: '2024, 2025',
+    date: 'Feb 2024 · Feb 2025',
     note: 'Built the WeTravel responsive site during HackJMI 2024.',
-  },
-  {
-    id: 'technozova-6',
-    event: 'Technozova 6.0',
-    role: 'Participant (24-Hour Build)',
-    date: 'Jan 2026',
-    note: 'Created DonorX — a blood-donor request board with urgency ranking and expiry checks.',
   },
 ]

@@ -1,30 +1,33 @@
 import { useState } from 'react'
 import { motion } from 'motion/react'
-import { Award, Calendar, ExternalLink, Eye, FileBadge, ShieldCheck, Trophy } from 'lucide-react'
+import { Award, Calendar, Eye, FileBadge, ShieldCheck, Trophy } from 'lucide-react'
 import { SectionHeader } from '../components/SectionHeader'
 import { Reveal } from '../components/Reveal'
 import { CERTIFICATE_CATEGORIES, certificates } from '../data/certificates'
 import { competitiveMilestones, participationEvents } from '../data/hackathons'
 
 export function CredentialsSection({ onOpenCertificate }) {
-  const [certTab, setCertTab] = useState('nxtwave')
+  const [certTab, setCertTab] = useState('all')
 
-  const visibleCerts = certificates.filter((c) => c.category === certTab)
+  const visibleCerts =
+    certTab === 'all'
+      ? certificates
+      : certificates.filter((c) => c.category === certTab)
 
   return (
     <section id="credentials" className="relative py-24 md:py-32">
       <div className="mx-auto max-w-[1360px] px-6 md:px-10">
-        {/* CERTIFICATIONS */}
+        {/* COMPACT CERTIFICATE & ACHIEVEMENT GALLERY */}
         <div id="certifications">
           <SectionHeader
             index="06"
-            eyebrow="Certifications"
-            titleLead="Credentials &"
+            eyebrow="Certificate & Achievement Gallery"
+            titleLead="Verified credentials &"
             titleAccent="continuous learning."
-            description="NxtWave certifications prioritized first. Click any card to inspect it in the fullscreen viewer."
+            description="Compact gallery across NxtWave, achievements, workshops, hackathons, and campus participation. Click any card for a larger preview."
           />
 
-          {/* Category tabs */}
+          {/* Category filter tabs */}
           <div
             role="tablist"
             aria-label="Certificate categories"
@@ -32,7 +35,10 @@ export function CredentialsSection({ onOpenCertificate }) {
           >
             {CERTIFICATE_CATEGORIES.map((cat) => {
               const active = certTab === cat.id
-              const count = certificates.filter((c) => c.category === cat.id).length
+              const count =
+                cat.id === 'all'
+                  ? certificates.length
+                  : certificates.filter((c) => c.category === cat.id).length
               return (
                 <button
                   key={cat.id}
@@ -40,21 +46,25 @@ export function CredentialsSection({ onOpenCertificate }) {
                   type="button"
                   aria-selected={active}
                   onClick={() => setCertTab(cat.id)}
-                  className={`relative isolate inline-flex items-center gap-2 rounded-full px-4 py-2 text-[12.5px] transition-colors cursor-pointer ${
+                  className={`relative isolate inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-[12px] transition-colors cursor-pointer ${
                     active ? 'font-semibold text-[#060709]' : 'text-[#9aa2b1] hover:text-[#f4f1ea]'
                   }`}
                 >
                   {active ? (
                     <motion.span
                       layoutId="cert-tab-pill"
-                      transition={{ type: 'spring', stiffness: 400, damping: 32 }}
+                      transition={{ type: 'spring', stiffness: 420, damping: 34 }}
                       className="absolute inset-0 z-0 rounded-full bg-[#f4f1ea]"
                     />
                   ) : (
                     <span className="absolute inset-0 z-0 rounded-full border border-[#f4f1ea]/12 bg-[#0b0e14]" />
                   )}
                   <span className="relative z-10">{cat.label}</span>
-                  <span className={`relative z-10 font-mono text-[10px] ${active ? 'text-[#060709]/65' : 'text-[#38e1ff]'}`}>
+                  <span
+                    className={`relative z-10 font-mono text-[10px] ${
+                      active ? 'text-[#060709]/65' : 'text-[#38e1ff]'
+                    }`}
+                  >
                     {count}
                   </span>
                 </button>
@@ -62,77 +72,82 @@ export function CredentialsSection({ onOpenCertificate }) {
             })}
           </div>
 
-          {/* Certificates Grid */}
-          <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          {/* Compact responsive certificate grid (4 cols xl, 3 cols lg, 2 cols sm) */}
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {visibleCerts.map((cert) => (
-              <Reveal key={cert.id}>
-                <button
-                  type="button"
-                  onClick={() => onOpenCertificate(cert)}
-                  className={`group flex h-full w-full flex-col justify-between overflow-hidden rounded-3xl border text-left transition-all cursor-pointer ${
-                    cert.placeholder
-                      ? 'border-dashed border-[#f4f1ea]/16 bg-[#0a0d12]/60 hover:border-[#f4f1ea]/30'
-                      : 'border-[#f4f1ea]/10 bg-[#0b0e14] hover:border-[#38e1ff]/45'
-                  }`}
-                >
-                  {/* Visual Preview Area */}
-                  <div className="relative flex aspect-[16/10] w-full items-center justify-center overflow-hidden border-b border-[#f4f1ea]/8 bg-[#0e121a]">
-                    {cert.image ? (
-                      <img
-                        src={cert.image}
-                        alt={cert.title}
-                        loading="lazy"
-                        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-                      />
-                    ) : (
-                      <div className="flex flex-col items-center gap-2 px-6 text-center">
-                        <div className="flex h-11 w-11 items-center justify-center rounded-2xl border border-[#f4f1ea]/10 bg-[#121722] text-[#38e1ff]">
-                          <FileBadge className="h-5 w-5" />
-                        </div>
-                        <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-[#8d96a6]">
-                          {cert.status}
-                        </span>
-                      </div>
-                    )}
+              <button
+                key={cert.id}
+                type="button"
+                onClick={() => onOpenCertificate(cert)}
+                className={`group flex h-full w-full flex-col overflow-hidden rounded-2xl border text-left transition-all duration-300 hover:-translate-y-0.5 cursor-pointer ${
+                  cert.placeholder
+                    ? 'border-dashed border-[#f4f1ea]/16 bg-[#0a0d12]/60 hover:border-[#f4f1ea]/30'
+                    : 'border-[#f4f1ea]/10 bg-[#0b0e14] hover:border-[#38e1ff]/45 hover:shadow-[0_12px_32px_rgba(0,0,0,0.45)]'
+                }`}
+              >
+                {/* Compact thumbnail preview */}
+                <div className="relative aspect-[16/10.5] w-full overflow-hidden border-b border-[#f4f1ea]/8 bg-[#0e121a]">
+                  {cert.image ? (
+                    <img
+                      src={cert.image}
+                      alt={cert.title}
+                      loading="lazy"
+                      className="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.04]"
+                    />
+                  ) : (
+                    <div className="flex h-full w-full flex-col items-center justify-center gap-1.5 px-4 text-center">
+                      <FileBadge className="h-5 w-5 text-[#38e1ff]/80" />
+                      <span className="font-mono text-[9.5px] uppercase tracking-[0.14em] text-[#8d96a6]">
+                        Slot Ready for Upload
+                      </span>
+                    </div>
+                  )}
 
-                    <span className="absolute right-3 top-3 inline-flex h-8 w-8 items-center justify-center rounded-full border border-[#f4f1ea]/16 bg-[#060709]/80 text-[#f4f1ea] opacity-0 backdrop-blur transition-opacity group-hover:opacity-100">
-                      <Eye className="h-3.5 w-3.5" />
+                  {/* Subtle hover eye badge */}
+                  <span className="pointer-events-none absolute right-2 top-2 inline-flex h-7 w-7 items-center justify-center rounded-full border border-[#f4f1ea]/18 bg-[#060709]/82 text-[#f4f1ea] opacity-0 backdrop-blur transition-opacity duration-200 group-hover:opacity-100">
+                    <Eye className="h-3.5 w-3.5" />
+                  </span>
+
+                  {/* Subtle verified icon badge ONLY when real verifyUrl exists */}
+                  {cert.verifyUrl ? (
+                    <span
+                      title="Verification link available"
+                      className="absolute left-2 top-2 inline-flex items-center gap-1 rounded-full border border-[#38e1ff]/40 bg-[#060709]/82 px-2 py-0.5 font-mono text-[9px] uppercase tracking-[0.08em] text-[#dff6fb] backdrop-blur"
+                    >
+                      <ShieldCheck className="h-2.5 w-2.5 text-[#38e1ff]" />
+                      Verified
+                    </span>
+                  ) : null}
+                </div>
+
+                {/* Compact card metadata */}
+                <div className="flex flex-1 flex-col justify-between p-3.5">
+                  <div>
+                    <h3 className="line-clamp-2 text-[13.5px] font-medium leading-snug text-[#f4f1ea]">
+                      {cert.title}
+                    </h3>
+                    <p className="mt-1 line-clamp-1 text-[11.5px] text-[#8e97a7]">
+                      {cert.organization}
+                    </p>
+                  </div>
+
+                  <div className="mt-3 flex items-center justify-between border-t border-[#f4f1ea]/7 pt-2 font-mono text-[10px] text-[#7c8594]">
+                    <span>{cert.year || '—'}</span>
+                    <span className="uppercase tracking-[0.1em] text-[#6ea8fe]/90">
+                      {cert.category}
                     </span>
                   </div>
-
-                  {/* Metadata */}
-                  <div className="flex flex-1 flex-col justify-between p-5">
-                    <div>
-                      <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[#6ea8fe]">
-                        {cert.issuer}
-                      </p>
-                      <h3 className="mt-1.5 text-[16px] font-medium leading-snug text-[#f4f1ea]">
-                        {cert.title}
-                      </h3>
-                    </div>
-
-                    <div className="mt-5 flex items-center justify-between border-t border-[#f4f1ea]/8 pt-3 font-mono text-[10.5px] text-[#9aa2b1]">
-                      <span>{cert.date || 'Date pending'}</span>
-                      {cert.verifyUrl ? (
-                        <span className="inline-flex items-center gap-1 text-[#38e1ff]">
-                          <ShieldCheck className="h-3.5 w-3.5" /> Verify <ExternalLink className="h-3 w-3" />
-                        </span>
-                      ) : (
-                        <span>Fullscreen view</span>
-                      )}
-                    </div>
-                  </div>
-                </button>
-              </Reveal>
+                </div>
+              </button>
             ))}
           </div>
         </div>
 
         {/* HACKATHONS & ACHIEVEMENTS */}
-        <div id="hackathons" className="mt-28 md:mt-36">
+        <div id="hackathons" className="mt-28 md:mt-32">
           <SectionHeader
             index="07"
-            eyebrow="Hackathons & Achievements"
+            eyebrow="Hackathons & Milestones"
             titleLead="Competitive milestones &"
             titleAccent="sprint participation."
             description="Outcomes are stated accurately based on verified records — separating qualified milestones from participation."

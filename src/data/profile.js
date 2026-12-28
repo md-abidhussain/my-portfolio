@@ -160,13 +160,6 @@ export const profile = {
       url: 'https://leetcode.com/u/md-abidhussain/',
       verified: true,
     },
-    {
-      id: 'codeforces',
-      label: 'Codeforces',
-      handle: 'abid_06',
-      url: 'https://codeforces.com/profile/abid_06',
-      verified: true,
-    },
   ],
 
   // Collaboration / freelance services

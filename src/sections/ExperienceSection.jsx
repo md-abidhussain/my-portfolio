@@ -45,11 +45,11 @@ export function ExperienceSection({ onOpenCertificate }) {
               onClick={() =>
                 onOpenCertificate({
                   title: item.certificateTitle,
-                  issuer: item.org,
+                  organization: item.org,
                   date: item.certificateDate,
                   image: item.certificateImage,
                   verifyUrl: item.certificateVerifyUrl,
-                  note: 'Listed on verified resume. Drop the original internship certificate image into src/assets/certificates/ and link it in src/data/experience.js.',
+                  description: item.summary,
                 })
               }
               className="inline-flex w-fit items-center gap-2 rounded-full border border-[#f4f1ea]/16 bg-[#f4f1ea]/[0.04] px-4 py-2 text-xs font-medium text-[#f4f1ea] transition-colors hover:border-[#38e1ff]/60 hover:text-[#dff6fb] cursor-pointer"

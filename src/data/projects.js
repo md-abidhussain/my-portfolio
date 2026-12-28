@@ -1,3 +1,8 @@
+import gramsetuPreview from '../assets/projects/gramsetu-dash.jpg'
+import loanlensPreview from '../assets/projects/loanlens-preview.jpg'
+import interviewPreview from '../assets/projects/interview-coach-preview.jpg'
+import airwearPreview from '../assets/projects/airwear-preview.jpg'
+
 /**
  * CENTRALIZED PROJECTS DATA
  * Add, edit, or reorder projects here without modifying any React components.
@@ -8,12 +13,14 @@
  * - 'Guided Internship Project'
  * - 'Workshop Project'
  * - 'No-Code Prototype'
+ * - 'College Minor Project'
  */
 
 export const DEVELOPMENT_LABELS = [
   'Independent Build',
   'Collaborative Project',
   'Guided Internship Project',
+  'College Minor Project',
   'Workshop Project',
   'No-Code Prototype',
 ]
@@ -65,6 +72,7 @@ export const featuredProjects = [
     ],
     githubUrl: 'https://github.com/md-abidhussain/GramSetu',
     liveUrl: 'https://gramsetu-india.vercel.app',
+    previewImage: gramsetuPreview,
     accent: '#38e1ff',
   },
   {
@@ -98,6 +106,7 @@ export const featuredProjects = [
     ],
     githubUrl: 'https://github.com/md-abidhussain/LoanLensAI',
     liveUrl: 'https://loanlens-ai.onrender.com',
+    previewImage: loanlensPreview,
     accent: '#6ea8fe',
   },
   {
@@ -132,6 +141,7 @@ export const featuredProjects = [
     ],
     githubUrl: 'https://github.com/md-abidhussain/AI-Interview-Coach',
     liveUrl: 'https://ai-interview-coach-6122005.streamlit.app',
+    previewImage: interviewPreview,
     accent: '#5eead4',
   },
   {
@@ -165,6 +175,7 @@ export const featuredProjects = [
     ],
     githubUrl: 'https://github.com/md-abidhussain/Intelligent-RAG-HR-Chatbot',
     liveUrl: null,
+    previewImage: null,
     accent: '#38bdf8',
   },
   {
@@ -199,7 +210,42 @@ export const featuredProjects = [
     ],
     githubUrl: 'https://github.com/md-abidhussain/Agentic-AI-Research-Paper-Assistant',
     liveUrl: null,
+    previewImage: null,
     accent: '#818cf8',
+  },
+  {
+    id: 'air-wear',
+    number: '06',
+    name: 'Air-Wear',
+    subtitle: 'Smart Weather & AQI Lifestyle Dashboard',
+    year: '2026',
+    category: 'College / Academic',
+    devLabel: 'College Minor Project',
+    context: 'College Minor Project · Jamia Hamdard',
+    teamNote: null,
+    contribution:
+      'Designed and built the real-time environmental dashboard, rule-based health/fashion/skincare recommendation engine, guest access flow, and GitHub Pages deployment.',
+    problem:
+      'Raw weather and AQI numbers rarely translate into clear, immediate clothing, health, and skincare decisions for daily commuters.',
+    solution:
+      'A responsive lifestyle dashboard consuming live weather and AQI API data for New Delhi to generate actionable health directives, fashion metrics, and skincare recommendations using clean rule-based logic.',
+    techStack: ['HTML', 'CSS', 'JavaScript', 'Bootstrap', 'Weather API', 'AQI API', 'GitHub Pages'],
+    features: [
+      'Real-time temperature, Air Quality Index (AQI), humidity, and UV index dashboard cards',
+      'Rule-based Health Directives, Fashion Metrics, and Skincare Protocol recommendations',
+      'Guest mode ("View as Guest") for instant access without forced sign-in',
+      'Built and submitted as a College Minor Project at Jamia Hamdard',
+    ],
+    architecture: [
+      { stage: 'API', label: 'Weather & AQI Fetch', detail: 'Real-Time City Telemetry' },
+      { stage: 'Engine', label: 'Rule-Based Logic', detail: 'Health, Outfit & Skincare Rules' },
+      { stage: 'Access', label: 'Auth / Guest Flow', detail: 'Instant Preview Protocol' },
+      { stage: 'UI', label: 'Responsive Dashboard', detail: 'Cards, Alerts & Refresh Control' },
+    ],
+    githubUrl: 'https://github.com/md-abidhussain/air-wear',
+    liveUrl: 'https://md-abidhussain.github.io/air-wear/',
+    previewImage: airwearPreview,
+    accent: '#38e1ff',
   },
 ]
 
@@ -334,15 +380,15 @@ export const projectLibrary = [
   {
     id: 'lib-airwear',
     name: 'Air-Wear Dashboard',
-    category: 'Frontend',
-    devLabel: 'Independent Build',
+    category: 'College / Academic',
+    devLabel: 'College Minor Project',
     year: '2026',
     summary:
-      'Dynamic lifestyle & clothing recommendation dashboard driven by live weather and AQI API data using rule-based JavaScript logic.',
+      'College Minor Project: smart lifestyle & clothing recommendation dashboard driven by live weather and AQI API data using rule-based JavaScript logic.',
     tech: ['HTML', 'CSS', 'JavaScript', 'Bootstrap', 'Weather & AQI API'],
     githubUrl: 'https://github.com/md-abidhussain/air-wear',
     liveUrl: 'https://md-abidhussain.github.io/air-wear/',
-    featured: false,
+    featured: true,
   },
   {
     id: 'lib-wanderlust',

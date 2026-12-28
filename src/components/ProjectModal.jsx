@@ -85,6 +85,16 @@ export function ProjectModal({ project, onClose }) {
 
             {/* Body */}
             <div className="space-y-8 p-6 md:p-10">
+              {project.previewImage ? (
+                <div className="overflow-hidden rounded-2xl border border-[#f4f1ea]/10 bg-[#080a0f]">
+                  <img
+                    src={project.previewImage}
+                    alt={`${project.name} live interface preview`}
+                    className="max-h-[420px] w-full object-cover object-top"
+                  />
+                </div>
+              ) : null}
+
               {project.teamNote ? (
                 <div className="flex items-start gap-3 rounded-2xl border border-[#6ea8fe]/25 bg-[#6ea8fe]/[0.06] p-4 text-sm text-[#dce8ff]">
                   <Users className="mt-0.5 h-4 w-4 shrink-0 text-[#6ea8fe]" />
