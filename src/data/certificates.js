@@ -33,6 +33,7 @@ import technozovaVolImg from '../assets/certificates/technozova-volunteer-2024.j
 import icidssdCoordImg from '../assets/certificates/icidssd-coordinator-2024.jpg'
 import ieeeMemberImg from '../assets/certificates/ieee-membership-2024.jpg'
 import ieeeWieImg from '../assets/certificates/ieee-wie-membership-2024.jpg'
+import irsdVolImg from '../assets/certificates/irsd-volunteer-2024.jpg'
 
 /**
  * CENTRALIZED CERTIFICATE & ACHIEVEMENT GALLERY DATA
@@ -354,6 +355,19 @@ export const certificates = [
     pdfUrl: null,
     verifyUrl: null,
     description: 'Certificate of Completion for serving as a GDSC Jamia Hamdard core team member.',
+  },
+  {
+    id: 'irsd-volunteer-2024',
+    category: 'participation',
+    title: 'Student Volunteer — 13th IRSD Conference',
+    organization: 'I2OR India × Green ThinkerZ × Jamia Hamdard',
+    year: '2024',
+    date: 'May 30, 2024',
+    image: irsdVolImg,
+    pdfUrl: null,
+    verifyUrl: null,
+    description:
+      'Certificate of Honour and Appreciation for outstanding contribution as Student Volunteer during the 13th International Conference on Interdisciplinary Research for Sustainable Development (Ref: IRSD2024/OCM-17).',
   },
   {
     id: 'icidssd-coordinator-2024',

@@ -13,8 +13,8 @@ export function SectionHeader({ index, eyebrow, titleLead, titleAccent, descript
       transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
       className={
         align === 'split'
-          ? 'mb-14 grid gap-6 border-b border-[#f4f1ea]/10 pb-8 md:mb-16 md:grid-cols-12 md:items-end'
-          : 'mb-14 border-b border-[#f4f1ea]/10 pb-8 md:mb-16'
+          ? 'mb-9 grid gap-5 border-b border-[#f4f1ea]/10 pb-6 md:mb-11 md:grid-cols-12 md:items-end'
+          : 'mb-9 border-b border-[#f4f1ea]/10 pb-6 md:mb-11'
       }
     >
       <div className={align === 'split' ? 'md:col-span-8' : ''}>

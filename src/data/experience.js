@@ -4,6 +4,7 @@ import gdgTeamCertImg from '../assets/certificates/gdg-jh-team-2024-25.jpg'
 import gdscCoreCertImg from '../assets/certificates/gdsc-jh-core-2023-24.jpg'
 import technozovaVolCertImg from '../assets/certificates/technozova-volunteer-2024.jpg'
 import icidssdCoordCertImg from '../assets/certificates/icidssd-coordinator-2024.jpg'
+import irsdVolCertImg from '../assets/certificates/irsd-volunteer-2024.jpg'
 
 /**
  * CENTRALIZED EXPERIENCE DATA
@@ -106,6 +107,22 @@ export const societies = [
     certificateTitle: 'Certificate of Appreciation — Student Volunteer, Technozova ’24',
     certificateDate: 'Nov 7, 2024',
     certificateImage: technozovaVolCertImg,
+    certificateVerifyUrl: null,
+  },
+  {
+    id: 'irsd-volunteer-2024',
+    org: 'I2OR India × Green ThinkerZ × Jamia Hamdard',
+    orgShort: 'IR',
+    role: 'Student Volunteer — 13th IRSD Conference',
+    duration: 'May 30, 2024',
+    location: 'SEST, Jamia Hamdard, New Delhi',
+    summary:
+      'Awarded a Certificate of Honour and Appreciation for outstanding contribution as a Student Volunteer during the 13th International Conference on Interdisciplinary Research for Sustainable Development (in association with Western Sydney University, Jamia Hamdard & IIT Bombay Spoken Tutorial).',
+    highlights: [],
+    technologies: ['Event Volunteering', 'Conference Support', 'Teamwork'],
+    certificateTitle: 'Certificate of Honour and Appreciation — Student Volunteer, IRSD 2024',
+    certificateDate: 'May 30, 2024',
+    certificateImage: irsdVolCertImg,
     certificateVerifyUrl: null,
   },
   {

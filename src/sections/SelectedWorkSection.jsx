@@ -11,7 +11,7 @@ import { featuredProjects } from '../data/projects'
  */
 export function SelectedWorkSection({ onSelectProject, reduced }) {
   return (
-    <section id="work" className="relative py-24 md:py-32">
+    <section id="work" className="relative py-14 md:py-20">
       <div className="mx-auto max-w-[1360px] px-6 md:px-10">
         <SectionHeader
           index="02"
@@ -92,28 +92,29 @@ export function SelectedWorkSection({ onSelectProject, reduced }) {
                     </p>
                   </div>
 
-                  {/* Clean inline action links */}
-                  <div className="mt-5 flex flex-wrap items-center gap-4 border-t border-[#f4f1ea]/8 pt-3.5 text-[12px]">
-                    <button
-                      type="button"
-                      onClick={() => onSelectProject(project)}
-                      className="inline-flex items-center gap-1 font-medium text-[#f4f1ea] transition-colors hover:text-[#38e1ff] cursor-pointer"
-                    >
-                      <Layers className="h-3.5 w-3.5 text-[#38e1ff]" />
-                      <span>Case Study</span>
-                    </button>
-
+                  {/* Clean inline action links with highlighted Live pill */}
+                  <div className="mt-5 flex flex-wrap items-center gap-3 border-t border-[#f4f1ea]/8 pt-3.5 text-[12px]">
                     {project.liveUrl ? (
                       <a
                         href={project.liveUrl}
                         target="_blank"
                         rel="noreferrer"
-                        className="inline-flex items-center gap-0.5 text-[#9aa2b1] transition-colors hover:text-[#f4f1ea]"
+                        className="group/live inline-flex items-center gap-1.5 rounded-full border border-[#38e1ff]/50 bg-[#38e1ff]/[0.12] px-3 py-1 font-medium text-[#dff6fb] transition-all hover:bg-[#38e1ff] hover:text-[#060709]"
                       >
+                        <span className="h-1.5 w-1.5 rounded-full bg-[#38e1ff] transition-colors group-hover/live:bg-[#060709]" />
                         <span>Live</span>
                         <ArrowUpRight className="h-3.5 w-3.5" />
                       </a>
                     ) : null}
+
+                    <button
+                      type="button"
+                      onClick={() => onSelectProject(project)}
+                      className="inline-flex items-center gap-1 font-medium text-[#f4f1ea] transition-colors hover:text-[#38e1ff] cursor-pointer"
+                    >
+                      <Layers className="h-3.5 w-3.5 text-[#6ea8fe]" />
+                      <span>Case Study</span>
+                    </button>
 
                     {project.githubUrl ? (
                       <a

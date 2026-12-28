@@ -35,7 +35,7 @@ export function ProjectLibrarySection() {
   }
 
   return (
-    <section id="library" className="relative py-24 md:py-32">
+    <section id="library" className="relative py-14 md:py-20">
       <div className="mx-auto max-w-[1360px] px-6 md:px-10">
         <SectionHeader
           index="04"
@@ -183,9 +183,10 @@ export function ProjectLibrarySection() {
                           href={item.liveUrl}
                           target="_blank"
                           rel="noreferrer"
-                          className="inline-flex items-center gap-1 text-xs font-medium text-[#38e1ff] transition-colors hover:text-[#f4f1ea]"
+                          className="inline-flex items-center gap-1.5 rounded-full border border-[#38e1ff]/45 bg-[#38e1ff]/[0.11] px-2.5 py-0.5 text-[11px] font-medium text-[#dff6fb] transition-all hover:bg-[#38e1ff] hover:text-[#060709]"
                         >
-                          Live <ArrowUpRight className="h-3.5 w-3.5" />
+                          <span className="h-1.5 w-1.5 rounded-full bg-[#38e1ff]" />
+                          Live <ArrowUpRight className="h-3 w-3" />
                         </a>
                       ) : null}
                     </div>

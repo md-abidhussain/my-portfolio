@@ -15,7 +15,7 @@ export function CredentialsSection({ onOpenCertificate }) {
       : certificates.filter((c) => c.category === certTab)
 
   return (
-    <section id="credentials" className="relative py-24 md:py-32">
+    <section id="credentials" className="relative py-14 md:py-20">
       <div className="mx-auto max-w-[1360px] px-6 md:px-10">
         {/* COMPACT CERTIFICATE & ACHIEVEMENT GALLERY */}
         <div id="certifications">
@@ -144,7 +144,7 @@ export function CredentialsSection({ onOpenCertificate }) {
         </div>
 
         {/* HACKATHONS & ACHIEVEMENTS */}
-        <div id="hackathons" className="mt-28 md:mt-32">
+        <div id="hackathons" className="mt-16 md:mt-20">
           <SectionHeader
             index="07"
             eyebrow="Hackathons & Milestones"

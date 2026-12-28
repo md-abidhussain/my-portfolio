@@ -22,20 +22,20 @@ export function HeroSection({ reduced }) {
     <section
       id="top"
       ref={containerRef}
-      className="relative flex min-h-screen items-center overflow-hidden pt-28 pb-20 md:pt-32 md:pb-24"
+      className="hero-backdrop relative flex min-h-[92vh] items-center overflow-hidden pt-24 pb-12 md:pt-28 md:pb-16"
     >
-      {/* Background architectural grid + atmospheric cyan spotlight */}
-      <div className="editorial-grid-bg pointer-events-none absolute inset-0 opacity-60 [mask-image:radial-gradient(ellipse_75%_65%_at_50%_35%,#000_35%,transparent_100%)]" />
+      {/* Vertical graph-paper grid overlay fading smoothly downward */}
+      <div className="hero-grid" aria-hidden="true" />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-40 right-[-10%] h-[580px] w-[580px] rounded-full bg-[#38e1ff]/[0.09] blur-[140px]"
+        className="pointer-events-none absolute -top-36 right-[-8%] z-0 h-[520px] w-[520px] rounded-full bg-[#38e1ff]/[0.07] blur-[140px]"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute bottom-0 left-[-12%] h-[420px] w-[420px] rounded-full bg-[#6ea8fe]/[0.08] blur-[130px]"
+        className="pointer-events-none absolute bottom-0 left-[-12%] z-0 h-[380px] w-[380px] rounded-full bg-[#6ea8fe]/[0.06] blur-[130px]"
       />
 
-      <div className="relative mx-auto w-full max-w-[1360px] px-6 md:px-10">
+      <div className="relative z-10 mx-auto w-full max-w-[1360px] px-6 md:px-10">
         {/* Top meta bar */}
         <motion.div
           initial={{ opacity: 0, y: 12 }}

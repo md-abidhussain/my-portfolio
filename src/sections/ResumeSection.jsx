@@ -5,7 +5,7 @@ import { profile } from '../data/profile'
 
 export function ResumeSection() {
   return (
-    <section id="resume" className="relative py-24 md:py-32">
+    <section id="resume" className="relative py-14 md:py-20">
       <div className="mx-auto max-w-[1360px] px-6 md:px-10">
         <SectionHeader
           index="08"

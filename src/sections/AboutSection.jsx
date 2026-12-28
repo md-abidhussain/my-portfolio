@@ -10,7 +10,7 @@ export function AboutSection({ reduced }) {
   }
 
   return (
-    <section id="about" className="relative py-24 md:py-32">
+    <section id="about" className="relative py-14 md:py-20">
       <div className="mx-auto max-w-[1360px] px-6 md:px-10">
         <SectionHeader
           index="01"
@@ -106,7 +106,7 @@ export function AboutSection({ reduced }) {
         </div>
 
         {/* Three Positioning Pillars */}
-        <div className="mt-16 grid gap-5 md:grid-cols-3">
+        <div className="mt-10 grid gap-5 md:grid-cols-3">
           {profile.pillars.map((pillar, i) => (
             <Reveal key={pillar.index} delay={i * 0.08}>
               <div className="group h-full rounded-3xl border border-[#f4f1ea]/10 bg-[#0a0d13] p-6 transition-colors hover:border-[#38e1ff]/35 md:p-7">

@@ -59,7 +59,7 @@ export function ContactSection() {
   }
 
   return (
-    <section id="contact" className="relative py-24 md:py-32">
+    <section id="contact" className="relative py-14 md:py-20">
       <div className="mx-auto max-w-[1360px] px-6 md:px-10">
         <SectionHeader
           index="09"

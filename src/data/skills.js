@@ -82,11 +82,11 @@ export const skillGroups = [
     title: 'Additional Capabilities',
     description: 'Cross-disciplinary strengths connecting product, automation, and visuals.',
     items: [
-      { name: 'Workflow Automation (n8n, Make, Automation Anywhere)', level: 'Practical Project Experience' },
+      { name: 'Workflow Automation (n8n, Make, Automation Anywhere, Botpress)', level: 'Practical Project Experience' },
       { name: 'Prompt Engineering', level: 'Practical Project Experience' },
       { name: 'UI/UX Design', level: 'Core Knowledge' },
       { name: 'Graphic Designing', level: 'Core Knowledge' },
-      { name: 'No-Code Development (Lovable, Wegic, Botpress)', level: 'Practical Project Experience' },
+      { name: 'No-Code Development (Lovable, Wegic)', level: 'Practical Project Experience' },
     ],
   },
 ]
