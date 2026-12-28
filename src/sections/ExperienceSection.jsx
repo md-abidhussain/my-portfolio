@@ -1,14 +1,13 @@
 import { useState } from 'react'
 import { motion } from 'motion/react'
-import { Briefcase, Calendar, FileBadge, MapPin, PlusCircle, Sparkles } from 'lucide-react'
+import { Calendar, FileBadge, MapPin } from 'lucide-react'
 import { SectionHeader } from '../components/SectionHeader'
 import { Reveal } from '../components/Reveal'
-import { internships, professionalExperience, societies } from '../data/experience'
+import { internships, societies } from '../data/experience'
 
 const TABS = [
   { id: 'internships', label: 'A. Internships', count: internships.length },
   { id: 'societies', label: 'B. Societies & Volunteering', count: societies.length },
-  { id: 'professional', label: 'C. Professional Experience', count: professionalExperience.length },
 ]
 
 export function ExperienceSection({ onOpenCertificate }) {
@@ -94,9 +93,9 @@ export function ExperienceSection({ onOpenCertificate }) {
         <SectionHeader
           index="03"
           eyebrow="Experience"
-          titleLead="Internships, campus work &"
-          titleAccent="future chapters."
-          description="Transparently separated between verified internships, campus leadership, and post-graduation employment."
+          titleLead="Internships &"
+          titleAccent="campus leadership."
+          description="Verified AI internships alongside student society and conference volunteering roles."
         />
 
         {/* Segmented tabs */}
@@ -144,51 +143,7 @@ export function ExperienceSection({ onOpenCertificate }) {
         ) : null}
 
         {activeTab === 'societies' ? (
-          societies.length ? (
-            <div className="space-y-5">{societies.map(renderRoleCard)}</div>
-          ) : (
-            <Reveal>
-              <div className="rounded-3xl border border-dashed border-[#f4f1ea]/16 bg-[#0b0e14]/70 p-10 text-center md:p-14">
-                <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-2xl border border-[#f4f1ea]/12 bg-[#12161f] text-[#6ea8fe]">
-                  <Sparkles className="h-5 w-5" />
-                </div>
-                <h3 className="text-lg font-medium text-[#f4f1ea]">
-                  College Societies &amp; Volunteering — Editable Slot
-                </h3>
-                <p className="mx-auto mt-2 max-w-lg text-sm leading-relaxed text-[#9aa2b1]">
-                  No unverified club roles are displayed here. Once you share or add your verified society or
-                  volunteering entries in <code className="font-mono text-xs text-[#38e1ff]">src/data/experience.js</code>,
-                  they will render automatically using the same card layout.
-                </p>
-              </div>
-            </Reveal>
-          )
-        ) : null}
-
-        {activeTab === 'professional' ? (
-          professionalExperience.length ? (
-            <div className="space-y-5">{professionalExperience.map(renderRoleCard)}</div>
-          ) : (
-            <Reveal>
-              <div className="rounded-3xl border border-dashed border-[#f4f1ea]/16 bg-[#0b0e14]/70 p-10 text-center md:p-14">
-                <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-2xl border border-[#38e1ff]/25 bg-[#38e1ff]/[0.07] text-[#38e1ff]">
-                  <Briefcase className="h-5 w-5" />
-                </div>
-                <h3 className="text-lg font-medium text-[#f4f1ea]">
-                  Open for First Full-Time Engineering Role (2027)
-                </h3>
-                <p className="mx-auto mt-2 max-w-lg text-sm leading-relaxed text-[#9aa2b1]">
-                  This section intentionally stays honest as an editable empty state until a verified full-time role
-                  is added. Add future entries directly inside{' '}
-                  <code className="font-mono text-xs text-[#38e1ff]">src/data/experience.js</code>.
-                </p>
-                <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-[#f4f1ea]/12 px-4 py-1.5 font-mono text-[11px] text-[#9aa2b1]">
-                  <PlusCircle className="h-3.5 w-3.5 text-[#38e1ff]" />
-                  <span>Ready for future employment records</span>
-                </div>
-              </div>
-            </Reveal>
-          )
+          <div className="space-y-5">{societies.map(renderRoleCard)}</div>
         ) : null}
       </div>
     </section>

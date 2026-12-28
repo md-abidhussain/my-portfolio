@@ -142,9 +142,3 @@ export const societies = [
     certificateVerifyUrl: null,
   },
 ]
-
-/**
- * C. Professional Experience
- * Intentionally kept as an editable empty state until a verified full-time role is added.
- */
-export const professionalExperience = []

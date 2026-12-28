@@ -64,33 +64,14 @@ export function HeroSection({ reduced }) {
         {/* Main asymmetric hero composition */}
         <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
           {/* Left editorial headline */}
-          <motion.div style={{ y: copyY }} className="lg:col-span-7">
-            <motion.p
-              initial={{ opacity: 0, y: 14 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.55, delay: 0.08 }}
-              className="mb-5 font-mono text-[12px] uppercase tracking-[0.26em] text-[#38e1ff]"
-            >
+          <motion.div style={{ y: copyY }} className="hero-content lg:col-span-7">
+            <p className="mb-5 font-mono text-[12px] uppercase tracking-[0.26em] text-[#ff9f43]">
               {profile.role}
-            </motion.p>
+            </p>
 
-            <h1 className="text-[clamp(3.1rem,7.2vw,6.2rem)] font-medium leading-[0.95] tracking-[-0.04em] text-[#f4f1ea]">
-              <motion.span
-                initial={{ opacity: 0, y: 26 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.72, delay: 0.14, ease: [0.22, 1, 0.36, 1] }}
-                className="block"
-              >
-                Mohd Abid
-              </motion.span>
-              <motion.span
-                initial={{ opacity: 0, y: 26 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.72, delay: 0.24, ease: [0.22, 1, 0.36, 1] }}
-                className="mt-1 block font-serif italic font-normal text-editorial-gradient"
-              >
-                Hussain.
-              </motion.span>
+            <h1 className="text-[clamp(3.1rem,7.2vw,6.2rem)] font-medium leading-[0.98] tracking-[-0.04em]">
+              <span className="block">Mohd Abid</span>
+              <span className="mt-1 block font-serif italic font-normal">Hussain.</span>
             </h1>
 
             <motion.p

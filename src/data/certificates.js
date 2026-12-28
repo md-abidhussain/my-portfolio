@@ -1,11 +1,31 @@
-// NxtWave CCBP 4.0 Academy
+// NxtWave CCBP 4.0 Academy — Core Courses
 import nxtwaveXpmImg from '../assets/certificates/nxtwave-xpm-4-0.jpg'
 import nxtwaveDbImg from '../assets/certificates/nxtwave-databases.jpg'
 import nxtwaveResponsiveImg from '../assets/certificates/nxtwave-responsive-website.jpg'
 import nxtwaveStaticImg from '../assets/certificates/nxtwave-static-website.jpg'
 
+// NxtWave — Streaks, Accomplishments, Workshops & Masterclasses
+import nxtwave365Img from '../assets/certificates/nxtwave-365-streak.jpg'
+import nxtwaveGc1Img from '../assets/certificates/nxtwave-gc1-buildathon-2024.jpg'
+import nxtwaveGenAiMegaImg from '../assets/certificates/nxtwave-genai-mega-2024.jpg'
+import nxtwaveUiUxCompImg from '../assets/certificates/nxtwave-uiux-completion-2024.jpg'
+import nxtwaveUiUxPartImg from '../assets/certificates/nxtwave-uiux-participation-2024.jpg'
+import nxtwaveRpaImg from '../assets/certificates/nxtwave-rpa-automation-anywhere-2026.jpg'
+import nxtwaveMvpImg from '../assets/certificates/nxtwave-mvp-lovable-2026.jpg'
+import nxtwaveMakeImg from '../assets/certificates/nxtwave-make-automation-2026.jpg'
+import nxtwaveMcpImg from '../assets/certificates/nxtwave-mcp-workshop-2025.jpg'
+import nxtwaveIdea2ImpactImg from '../assets/certificates/nxtwave-idea2impact-shortlist-2026.jpg'
+import nxtwaveInterviewMcImg from '../assets/certificates/nxtwave-masterclass-interview-2024.jpg'
+import nxtwaveLsegMcImg from '../assets/certificates/nxtwave-masterclass-lseg-2025.jpg'
+import nxtwaveUdaanMcImg from '../assets/certificates/nxtwave-masterclass-udaan-ai-2025.jpg'
+import nxtwaveTier4McImg from '../assets/certificates/nxtwave-masterclass-tier4-2025.jpg'
+import nxtwaveAmazonPodImg from '../assets/certificates/nxtwave-podcast-amazon-2026.jpg'
+import nxtwaveStartupPodImg from '../assets/certificates/nxtwave-podcast-startup-2026.jpg'
+import nxtwaveGooglePodImg from '../assets/certificates/nxtwave-podcast-google-2025.jpg'
+
 // Achievements / Internships / Industry Certifications
 import oracleOciImg from '../assets/certificates/oracle-oci-ai-2025.jpg'
+import awsGenAiImg from '../assets/certificates/aws-intro-genai-2025.jpg'
 import codingBlocksImg from '../assets/certificates/coding-blocks-ai-intern-2026.jpg'
 import edunetAzureImg from '../assets/certificates/edunet-microsoft-ai-azure-2025.jpg'
 
@@ -19,6 +39,8 @@ import cccWeb3Img from '../assets/certificates/ccc-shardeum-web3-2024.jpg'
 import tezosProfileImg from '../assets/certificates/tezos-profile-building-2024.jpg'
 
 // Hackathons
+import openAiMasteryImg from '../assets/certificates/openai-nxtwave-mastery-2025.jpg'
+import openAiBuildathonImg from '../assets/certificates/openai-nxtwave-buildathon-2025.jpg'
 import buildBeaconImg from '../assets/certificates/ieee-buildbeacon-2026.jpg'
 import hackFestImg from '../assets/certificates/gdg-hackfest-2025.jpg'
 import hackJmi2025Img from '../assets/certificates/hackjmi-2025.jpg'
@@ -30,35 +52,31 @@ import gdgTeamImg from '../assets/certificates/gdg-jh-team-2024-25.jpg'
 import gdscCoreImg from '../assets/certificates/gdsc-jh-core-2023-24.jpg'
 import paradoxMlImg from '../assets/certificates/paradox-ml-challenge-2024.jpg'
 import technozovaVolImg from '../assets/certificates/technozova-volunteer-2024.jpg'
+import irsdVolImg from '../assets/certificates/irsd-volunteer-2024.jpg'
 import icidssdCoordImg from '../assets/certificates/icidssd-coordinator-2024.jpg'
 import ieeeMemberImg from '../assets/certificates/ieee-membership-2024.jpg'
 import ieeeWieImg from '../assets/certificates/ieee-wie-membership-2024.jpg'
-import irsdVolImg from '../assets/certificates/irsd-volunteer-2024.jpg'
 
 /**
  * CENTRALIZED CERTIFICATE & ACHIEVEMENT GALLERY DATA
- * Add new certificates by importing the image (and optional PDF) above and appending an object below.
+ * Zero duplicates, zero placeholder cards, zero fabricated verification URLs.
  *
  * Fields supported:
- *   id, title, organization, category ('nxtwave' | 'workshops' | 'hackathons' | 'participation' | 'achievements'),
- *   year, date (optional), image (import or null), pdfUrl (optional), verifyUrl (optional), description (optional)
- *
- * Rules:
- * - Only include real, verified documents supplied by Mohd Abid Hussain.
- * - Never invent verification URLs. Leave `verifyUrl: null` if none exists.
+ *   id, title, organization, category ('nxtwave' | 'achievements' | 'workshops' | 'hackathons' | 'participation'),
+ *   year, date (optional), image, pdfUrl (optional), verifyUrl (optional), description (optional)
  */
 
 export const CERTIFICATE_CATEGORIES = [
-  { id: 'all', label: 'All' },
   { id: 'nxtwave', label: 'NxtWave' },
   { id: 'achievements', label: 'Achievements' },
   { id: 'workshops', label: 'Workshops' },
   { id: 'hackathons', label: 'Hackathons' },
   { id: 'participation', label: 'Participation' },
+  { id: 'all', label: 'All' },
 ]
 
 export const certificates = [
-  // ── 1. NxtWave ──────────────────────────────────────────────────────────────
+  // ── 1. NxtWave (Core Courses & Academy Milestones) ──────────────────────────
   {
     id: 'nxtwave-xpm-4-0',
     category: 'nxtwave',
@@ -108,20 +126,43 @@ export const certificates = [
     description: 'Core frontend foundations with HTML, CSS, and Bootstrap.',
   },
   {
-    id: 'nxtwave-ccbp-slot',
+    id: 'nxtwave-gc1-buildathon-2024',
     category: 'nxtwave',
-    title: 'CCBP 4.0 Academy — Additional Course Certificates',
+    title: 'Growth Cycle 1 BuildAThon Accomplishment',
     organization: 'NxtWave CCBP 4.0 Academy',
-    year: 'Ongoing',
-    date: null,
-    image: null,
+    year: '2024',
+    date: 'Nov 05, 2024',
+    image: nxtwaveGc1Img,
     pdfUrl: null,
     verifyUrl: null,
-    description: 'Reserved slot for upcoming CCBP 4.0 course certificates as they are completed and uploaded.',
-    placeholder: true,
+    description: 'Completed two industry-ready projects in two weeks during the Growth Cycle 1 BuildAThon.',
+  },
+  {
+    id: 'nxtwave-365-streak',
+    category: 'nxtwave',
+    title: '365-Day Learning Streak (Top 10%)',
+    organization: 'NxtWave Academy',
+    year: '2026',
+    date: null,
+    image: nxtwave365Img,
+    pdfUrl: null,
+    verifyUrl: null,
+    description: 'Consistent 365-day learning streak badge recognized in the Top 10% learners.',
   },
 
-  // ── 2. Achievements (Certifications & Internship Completions) ───────────────
+  // ── 2. Achievements (Industry Certifications & Internships) ─────────────────
+  {
+    id: 'coding-blocks-ai-intern',
+    category: 'achievements',
+    title: 'AI Engineer Internship Certificate',
+    organization: 'Coding Blocks School of Technology',
+    year: '2026',
+    date: 'Jun 01 – Jul 14, 2026',
+    image: codingBlocksImg,
+    pdfUrl: null,
+    verifyUrl: null,
+    description: 'Certificate of Internship as an AI Engineer working on Generative AI and ML prototypes.',
+  },
   {
     id: 'oracle-oci-ai-2025',
     category: 'achievements',
@@ -135,16 +176,16 @@ export const certificates = [
     description: 'Oracle Certified Foundations Associate — valid until Oct 27, 2027 (ID: 102994189OCI25AICFA).',
   },
   {
-    id: 'coding-blocks-ai-intern',
+    id: 'aws-intro-genai-2025',
     category: 'achievements',
-    title: 'AI Engineer Internship Certificate',
-    organization: 'Coding Blocks School of Technology',
-    year: '2026',
-    date: 'Jun 01 – Jul 14, 2026',
-    image: codingBlocksImg,
+    title: 'Introduction to Generative AI — Art of the Possible',
+    organization: 'AWS Training & Certification',
+    year: '2025',
+    date: 'Sep 16, 2025',
+    image: awsGenAiImg,
     pdfUrl: null,
     verifyUrl: null,
-    description: 'Certificate of Internship as an AI Engineer working on Generative AI and ML prototypes.',
+    description: 'AWS completion certificate covering foundational Generative AI concepts and real-world use cases.',
   },
   {
     id: 'edunet-ai-azure-intern',
@@ -159,7 +200,19 @@ export const certificates = [
     description: '4-week AI Azure internship implemented by Edunet Foundation in collaboration with Microsoft & AICTE.',
   },
 
-  // ── 3. Workshops ────────────────────────────────────────────────────────────
+  // ── 3. Workshops & Project Completions ──────────────────────────────────────
+  {
+    id: 'nxtwave-mvp-lovable-2026',
+    category: 'workshops',
+    title: 'Build and Launch Your MVP Workshop',
+    organization: 'NxtWave CCBP 4.0 Academy',
+    year: '2026',
+    date: 'May 20, 2026',
+    image: nxtwaveMvpImg,
+    pdfUrl: null,
+    verifyUrl: null,
+    description: 'Problem identification, MVP planning, and building apps with Lovable.dev, Supabase, and Leonardo AI.',
+  },
   {
     id: 'sololearn-java-2026',
     category: 'workshops',
@@ -171,6 +224,42 @@ export const certificates = [
     pdfUrl: null,
     verifyUrl: null,
     description: 'Course certificate demonstrating theoretical and practical understanding of Java (ID: CC-GB0TJR26).',
+  },
+  {
+    id: 'nxtwave-rpa-automation-2026',
+    category: 'workshops',
+    title: 'AI & RPA Workshop (Automation Anywhere)',
+    organization: 'NxtWave',
+    year: '2026',
+    date: 'Feb 27, 2026',
+    image: nxtwaveRpaImg,
+    pdfUrl: null,
+    verifyUrl: null,
+    description: 'Attended AI and Robotic Process Automation Workshop with foundational proficiency in Automation Anywhere.',
+  },
+  {
+    id: 'nxtwave-make-automation-2026',
+    category: 'workshops',
+    title: 'AI Workflows & Automation Workshop (Make.com)',
+    organization: 'NxtWave Academy',
+    year: '2026',
+    date: 'Jan 22, 2026',
+    image: nxtwaveMakeImg,
+    pdfUrl: null,
+    verifyUrl: null,
+    description: 'End-to-end automation workflows using Make.com, AI agents, MCP servers, and APIs.',
+  },
+  {
+    id: 'nxtwave-mcp-workshop-2025',
+    category: 'workshops',
+    title: 'MCP Mega Workshop — Project Completion',
+    organization: 'NxtWave CCBP 4.0 Academy',
+    year: '2025',
+    date: 'Aug 09, 2025',
+    image: nxtwaveMcpImg,
+    pdfUrl: null,
+    verifyUrl: null,
+    description: 'Model Context Protocol fundamentals integrating AI with Cursor IDE, Pipedream, and MCP Servers.',
   },
   {
     id: 'be10x-ai-tools-2025',
@@ -185,6 +274,18 @@ export const certificates = [
     description: 'Practical AI productivity, data analysis, and coding assistance workshop.',
   },
   {
+    id: 'nxtwave-uiux-completion-2024',
+    category: 'workshops',
+    title: 'UI/UX Mega Workshop — Figma Redesign',
+    organization: 'NxtWave CCBP 4.0 Academy',
+    year: '2024',
+    date: 'Dec 25, 2024',
+    image: nxtwaveUiUxCompImg,
+    pdfUrl: null,
+    verifyUrl: null,
+    description: 'Redesigned an app using Figma; hosted by Aman Maheshwari, Head of Product Design at NxtWave.',
+  },
+  {
     id: 'gdg-genai-study-jams-2024',
     category: 'workshops',
     title: 'Gen AI Study Jams',
@@ -195,6 +296,18 @@ export const certificates = [
     pdfUrl: null,
     verifyUrl: null,
     description: 'Completed the Generative AI Study Jams cohort conducted by GDG on Campus Jamia Hamdard.',
+  },
+  {
+    id: 'nxtwave-genai-mega-2024',
+    category: 'workshops',
+    title: 'Generative AI Mega Workshop 2.0',
+    organization: 'NxtWave CCBP 4.0 Academy',
+    year: '2024',
+    date: 'Sep 24, 2024',
+    image: nxtwaveGenAiMegaImg,
+    pdfUrl: null,
+    verifyUrl: null,
+    description: 'Built a pitch-ready product using 10+ AI tools; hosted by Mr. Tezan Sahu, SDE II at Microsoft.',
   },
   {
     id: 'iitb-html-2024',
@@ -245,7 +358,19 @@ export const certificates = [
     description: 'Certificate of Appreciation in collaboration with Placement Cell, SEST & IAPC, Jamia Hamdard.',
   },
 
-  // ── 4. Hackathons ───────────────────────────────────────────────────────────
+  // ── 4. Hackathons & Buildathons ─────────────────────────────────────────────
+  {
+    id: 'nxtwave-idea2impact-shortlist-2026',
+    category: 'hackathons',
+    title: 'Idea2Impact Offline Hackathon — Shortlisted',
+    organization: 'NxtWave Academy (NIAT Campus, Hyderabad)',
+    year: '2026',
+    date: 'Aug 02, 2026',
+    image: nxtwaveIdea2ImpactImg,
+    pdfUrl: null,
+    verifyUrl: null,
+    description: 'Shortlist confirmation email for the Idea2Impact Offline Hackathon finale in Hyderabad.',
+  },
   {
     id: 'ieee-buildbeacon-2026',
     category: 'hackathons',
@@ -269,6 +394,30 @@ export const certificates = [
     pdfUrl: null,
     verifyUrl: null,
     description: '24-hour global online hackathon participation.',
+  },
+  {
+    id: 'openai-nxtwave-mastery-2025',
+    category: 'hackathons',
+    title: 'GenAI Buildathon — Mastery Workshop Appreciation',
+    organization: 'OpenAI Academy × NxtWave',
+    year: '2025',
+    date: 'Sep 15, 2025',
+    image: openAiMasteryImg,
+    pdfUrl: null,
+    verifyUrl: null,
+    description: 'Completed the Generative AI Mastery Workshop as part of India’s Biggest GenAI Buildathon.',
+  },
+  {
+    id: 'openai-nxtwave-buildathon-2025',
+    category: 'hackathons',
+    title: 'GenAI Buildathon — Participation',
+    organization: 'OpenAI Academy × NxtWave',
+    year: '2025',
+    date: 'Aug 31, 2025',
+    image: openAiBuildathonImg,
+    pdfUrl: null,
+    verifyUrl: null,
+    description: 'Certificate of Participation in India’s Biggest GenAI Buildathon.',
   },
   {
     id: 'hackjmi-2025',
@@ -295,7 +444,43 @@ export const certificates = [
     description: 'Certificate of Participation in HackJMI 2024.',
   },
 
-  // ── 5. Participation & Community ────────────────────────────────────────────
+  // ── 5. Participation, Masterclasses & Community ─────────────────────────────
+  {
+    id: 'nxtwave-podcast-amazon-2026',
+    category: 'participation',
+    title: 'Podcast: The Engineering Cheat Sheet',
+    organization: 'NxtWave CCBP 4.0 Academy',
+    year: '2026',
+    date: 'Jul 23, 2026',
+    image: nxtwaveAmazonPodImg,
+    pdfUrl: null,
+    verifyUrl: null,
+    description: 'Session with Mr. Harshit Singh, SDE II at Amazon, on engineering profiles, open source & DSA.',
+  },
+  {
+    id: 'nxtwave-podcast-startup-2026',
+    category: 'participation',
+    title: 'Podcast: Inside the Startup Ecosystem',
+    organization: 'NxtWave CCBP 4.0 Academy',
+    year: '2026',
+    date: 'Mar 17, 2026',
+    image: nxtwaveStartupPodImg,
+    pdfUrl: null,
+    verifyUrl: null,
+    description: 'Session with Ms. Vinutha Naga Rallapalli (WE Hub / The Funding Office) on startups and funding.',
+  },
+  {
+    id: 'nxtwave-podcast-google-2025',
+    category: 'participation',
+    title: 'Podcast: What Google Looks for in Engineers',
+    organization: 'NxtWave CCBP 4.0 Academy',
+    year: '2025',
+    date: 'Aug 16, 2025',
+    image: nxtwaveGooglePodImg,
+    pdfUrl: null,
+    verifyUrl: null,
+    description: 'Session with Mr. Mrinal Ahlawat, Staff Engineer at Google, on product thinking and real-world skills.',
+  },
   {
     id: '0x0pirates-techtalk-2025',
     category: 'participation',
@@ -309,6 +494,42 @@ export const certificates = [
     description: 'Active participation in the Cybersecurity, Data Science & AI tech talk.',
   },
   {
+    id: 'nxtwave-masterclass-lseg-2025',
+    category: 'participation',
+    title: 'Masterclass: From Resume to Offer',
+    organization: 'NxtWave CCBP 4.0 Academy',
+    year: '2025',
+    date: 'Jun 27, 2025',
+    image: nxtwaveLsegMcImg,
+    pdfUrl: null,
+    verifyUrl: null,
+    description: 'Interview hacks masterclass by Mr. Harshal Nagar, Manager – Talent Acquisition at LSEG.',
+  },
+  {
+    id: 'nxtwave-masterclass-tier4-2025',
+    category: 'participation',
+    title: 'Masterclass: Autonomous Vehicles',
+    organization: 'NxtWave CCBP 4.0 Academy',
+    year: '2025',
+    date: 'Apr 12, 2025',
+    image: nxtwaveTier4McImg,
+    pdfUrl: null,
+    verifyUrl: null,
+    description: 'Session by Mr. Shinpei Kato, Founder & CEO of Tier IV, on autonomous vehicle opportunities.',
+  },
+  {
+    id: 'nxtwave-masterclass-udaan-ai-2025',
+    category: 'participation',
+    title: 'Masterclass: Skills for Exciting AI Jobs',
+    organization: 'NxtWave CCBP 4.0 Academy',
+    year: '2025',
+    date: 'Feb 20, 2025',
+    image: nxtwaveUdaanMcImg,
+    pdfUrl: null,
+    verifyUrl: null,
+    description: 'Session by Mr. Pranjal Singh, Staff Data Scientist at Udaan.',
+  },
+  {
     id: 'gdg-jh-team-2024-25',
     category: 'participation',
     title: 'GDG on Campus Team Member (2024–2025)',
@@ -319,6 +540,18 @@ export const certificates = [
     pdfUrl: null,
     verifyUrl: null,
     description: 'Certificate of Completion for serving as a GDG on Campus Jamia Hamdard team member.',
+  },
+  {
+    id: 'nxtwave-uiux-participation-2024',
+    category: 'participation',
+    title: 'UI/UX Mega Workshop — Participation',
+    organization: 'NxtWave CCBP 4.0 Academy',
+    year: '2024',
+    date: 'Dec 22, 2024',
+    image: nxtwaveUiUxPartImg,
+    pdfUrl: null,
+    verifyUrl: null,
+    description: 'Participation certificate for UI/UX Mega Workshop hosted by Mr. Aman Maheshwari.',
   },
   {
     id: 'paradox-ml-2024',
@@ -343,6 +576,18 @@ export const certificates = [
     pdfUrl: null,
     verifyUrl: null,
     description: 'Certificate of Appreciation for active volunteering at Technozova ’24.',
+  },
+  {
+    id: 'nxtwave-masterclass-interview-2024',
+    category: 'participation',
+    title: 'Masterclass: The Interview Game Changer',
+    organization: 'NxtWave CCBP 4.0 Academy',
+    year: '2024',
+    date: 'Oct 30, 2024',
+    image: nxtwaveInterviewMcImg,
+    pdfUrl: null,
+    verifyUrl: null,
+    description: 'Session by Ms. Madhura Gade, Interview Coach and Strategist.',
   },
   {
     id: 'gdsc-jh-core-2023-24',

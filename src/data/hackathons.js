@@ -9,11 +9,11 @@ export const competitiveMilestones = [
     id: 'idea2impact-2026',
     event: 'NxtWave Idea2Impact Hackathon',
     outcome: 'Offline Finale — Hyderabad',
-    date: 'Aug 2026',
+    date: 'Aug 02, 2026',
     detail:
-      'Cleared the online round and advanced to the offline finale in Hyderabad, building GramSetu AI collaboratively with teammates.',
+      'Shortlisted from the online round for the offline finale at NIAT Campus, Hyderabad, building GramSetu AI collaboratively with teammates.',
     project: 'GramSetu AI',
-    verifiedSource: 'Supplied resumes (AI/GenAI & Full Stack PDFs)',
+    verifiedSource: 'Official shortlist email & supplied resumes',
   },
   {
     id: 'sih-2025',
