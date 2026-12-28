@@ -83,6 +83,8 @@ npm run preview
 
 ## Deployment
 
+Live deployment: **https://mohd-abid-portfolio.vercel.app/**
+
 - **Vercel:** Import this repository → Framework preset `Vite` → Build command `npm run build` → Output directory `dist`.
 - **Netlify:** Build command `npm run build` → Publish directory `dist`.
 

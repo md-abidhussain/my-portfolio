@@ -12,7 +12,6 @@ export function HeroSection({ reduced }) {
 
   const portraitY = useTransform(scrollYProgress, [0, 1], reduced ? [0, 0] : [0, 56])
   const copyY = useTransform(scrollYProgress, [0, 1], reduced ? [0, 0] : [0, 26])
-  const ringRotate = useTransform(scrollYProgress, [0, 1], reduced ? [0, 0] : [0, 18])
 
   const scrollTo = (id) => {
     const el = document.getElementById(id)
@@ -156,56 +155,25 @@ export function HeroSection({ reduced }) {
             </motion.div>
           </motion.div>
 
-          {/* Right art-directed portrait composition */}
+          {/* Right seamless monochrome halftone portrait matching reference editorial style */}
           <motion.div
             style={{ y: portraitY }}
             initial={{ opacity: 0, scale: 0.96 }}
             animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.85, delay: 0.22, ease: [0.22, 1, 0.36, 1] }}
-            className="relative mx-auto w-full max-w-[440px] lg:col-span-5 lg:max-w-none"
+            transition={{ duration: 0.9, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
+            className="relative mx-auto flex w-full max-w-[460px] items-end justify-center lg:col-span-5 lg:max-w-none"
           >
-            {/* Subtle orbital hairline arc behind portrait */}
-            <motion.div
-              style={{ rotate: ringRotate }}
+            {/* Subtle atmospheric backlight behind head & shoulders */}
+            <div
               aria-hidden="true"
-              className="pointer-events-none absolute -inset-4 rounded-[36px] border border-[#f4f1ea]/[0.07]"
+              className="pointer-events-none absolute left-1/2 top-[38%] h-[340px] w-[340px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#38e1ff]/[0.09] blur-[100px]"
             />
 
-            <div className="portrait-stage group relative overflow-hidden rounded-[28px] border border-[#f4f1ea]/12 p-3 shadow-[0_32px_100px_rgba(0,0,0,0.65)]">
-              {/* Top frame registration strip */}
-              <div className="mb-3 flex items-center justify-between px-2 font-mono text-[10px] uppercase tracking-[0.18em] text-[#9aa2b1]">
-                <span>Portrait // 2026</span>
-                <span className="text-[#38e1ff]">28.51&deg;N 77.25&deg;E</span>
-              </div>
-
-              <div className="relative aspect-[4/4.3] overflow-hidden rounded-[20px] bg-[#dde3ee]">
-                <img
-                  src={profile.portrait}
-                  alt={profile.portraitAlt}
-                  className="h-full w-full object-cover object-top transition-all duration-700 [filter:contrast(1.04)_saturate(0.82)] group-hover:scale-[1.03] group-hover:[filter:contrast(1.05)_saturate(1)]"
-                />
-                {/* Soft editorial vignette so portrait integrates seamlessly into obsidian ground */}
-                <div
-                  aria-hidden="true"
-                  className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_35%,transparent_48%,rgba(6,7,9,0.52)_100%)]"
-                />
-                <div
-                  aria-hidden="true"
-                  className="pointer-events-none absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-t from-[#060709]/85 via-[#060709]/25 to-transparent"
-                />
-
-                {/* Bottom glass caption inside frame */}
-                <div className="absolute inset-x-3 bottom-3 flex items-center justify-between rounded-2xl border border-[#f4f1ea]/14 bg-[#07090e]/72 px-4 py-2.5 backdrop-blur-md">
-                  <div>
-                    <p className="text-xs font-medium text-[#f4f1ea]">Jamia Hamdard</p>
-                    <p className="font-mono text-[10px] text-[#9aa2b1]">CGPA 8.55/10 · Class of 2027</p>
-                  </div>
-                  <span className="rounded-full border border-[#38e1ff]/35 bg-[#38e1ff]/10 px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-[#dff6fb]">
-                    NxtWave 4.0
-                  </span>
-                </div>
-              </div>
-            </div>
+            <img
+              src={profile.heroPortrait}
+              alt={profile.portraitAlt}
+              className="relative z-10 w-full max-w-[470px] select-none object-contain [mask-image:linear-gradient(to_bottom,#000_72%,transparent_100%)]"
+            />
           </motion.div>
         </div>
       </div>

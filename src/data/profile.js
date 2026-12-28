@@ -1,4 +1,5 @@
 import portraitImg from '../assets/abid-portrait.jpg'
+import heroHalftoneImg from '../assets/abid-portrait-halftone.png'
 
 /**
  * CENTRALIZED PROFILE & SITE CONFIGURATION
@@ -21,6 +22,7 @@ export const profile = {
   // Phone omitted from public display by default; uncomment or add if you wish to display it.
   // phone: '+91 9506574673',
   portrait: portraitImg,
+  heroPortrait: heroHalftoneImg,
   portraitAlt: 'Portrait of Mohd Abid Hussain wearing glasses and a dark blazer',
 
   // Optional form endpoint (e.g., Formspree URL "https://formspree.io/f/xxxxxx").
