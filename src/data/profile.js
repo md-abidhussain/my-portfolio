@@ -156,23 +156,16 @@ export const profile = {
     {
       id: 'leetcode',
       label: 'LeetCode',
-      handle: 'Add exact profile URL',
-      url: null, // Replace with your exact profile URL, e.g. https://leetcode.com/u/<username>/
-      verified: false,
+      handle: 'md-abidhussain',
+      url: 'https://leetcode.com/u/md-abidhussain/',
+      verified: true,
     },
     {
       id: 'codeforces',
       label: 'Codeforces',
-      handle: 'Add exact profile URL',
-      url: null, // Replace with your exact profile URL
-      verified: false,
-    },
-    {
-      id: 'nxtwave',
-      label: 'NxtWave Profile',
-      handle: 'Add exact profile URL',
-      url: null, // Replace with your CCBP public profile URL
-      verified: false,
+      handle: 'abid_06',
+      url: 'https://codeforces.com/profile/abid_06',
+      verified: true,
     },
   ],
 

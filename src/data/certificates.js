@@ -1,3 +1,7 @@
+import nxtwaveStaticImg from '../assets/certificates/nxtwave-static-website.jpg'
+import nxtwaveDbImg from '../assets/certificates/nxtwave-databases.jpg'
+import nxtwaveXpmImg from '../assets/certificates/nxtwave-xpm-4-0.jpg'
+
 /**
  * CENTRALIZED CERTIFICATIONS DATA
  * Prioritizes NxtWave first, followed by Technical, AI & Cloud, Workshop, and Participation.
@@ -19,15 +23,48 @@ export const CERTIFICATE_CATEGORIES = [
 export const certificates = [
   // A. NxtWave Certifications (Prioritized)
   {
-    id: 'nxtwave-ccbp',
+    id: 'nxtwave-xpm-4-0',
     category: 'nxtwave',
-    title: 'CCBP 4.0 Full Stack Development Program (Coursework)',
+    title: 'XPM 4.0 Fundamentals — Exponential Performance Mindset',
     issuer: 'NxtWave CCBP 4.0 Academy',
-    date: 'Ongoing',
+    date: 'Mar 03, 2026',
+    image: nxtwaveXpmImg,
+    verifyUrl: 'https://certificates.ccbp.in/academy/xpm-4-0-fundamentals?id=MTVKBSZQAA',
+    note: 'Skills covered: Creating Personal Identity, Integrity, Setting Goals & Priorities.',
+    status: 'Verified Certificate',
+  },
+  {
+    id: 'nxtwave-databases',
+    category: 'nxtwave',
+    title: 'Introduction to Databases (SQL)',
+    issuer: 'NxtWave CCBP 4.0 Academy',
+    date: 'Sep 28, 2025',
+    image: nxtwaveDbImg,
+    verifyUrl: 'https://certificates.ccbp.in/academy/introduction-to-databases?id=PYCHLKPROK',
+    note: 'Verified completion certificate covering relational database fundamentals and SQL.',
+    status: 'Verified Certificate',
+  },
+  {
+    id: 'nxtwave-static-website',
+    category: 'nxtwave',
+    title: 'Build Your Own Static Website',
+    issuer: 'NxtWave CCBP 4.0 Academy',
+    date: 'Jan 20, 2025',
+    image: nxtwaveStaticImg,
+    verifyUrl: 'https://certificates.ccbp.in/academy/static-website?id=FSQNIWPYST',
+    note: 'Verified completion certificate covering HTML, CSS, and Bootstrap.',
+    status: 'Verified Certificate',
+  },
+  {
+    id: 'nxtwave-responsive-website',
+    category: 'nxtwave',
+    title: 'Build Your Own Responsive Website',
+    issuer: 'NxtWave CCBP 4.0 Academy',
+    date: null,
     image: null,
-    verifyUrl: null,
-    note: 'Drop your verified NxtWave module certificate images in src/assets/certificates/ and register them here.',
-    status: 'Image pending upload',
+    verifyUrl: 'https://certificates.ccbp.in/academy/build-your-own-responsive-website?id=ZMHTPOJHGP',
+    note: 'Verification URL is live. Upload the PDF/image scan to display it directly in the card and lightbox.',
+    status: 'Verified URL · Image pending',
   },
   {
     id: 'nxtwave-idea2impact',

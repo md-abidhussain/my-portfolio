@@ -114,9 +114,22 @@ export function CertificateLightbox({ certificate, onClose }) {
                   {certificate.note ||
                     'Add the original certificate scan to src/assets/certificates/ and reference it inside src/data/certificates.js.'}
                 </p>
-                <p className="mt-4 inline-flex items-center gap-2 rounded-full border border-[#f4f1ea]/12 bg-[#f4f1ea]/[0.04] px-3.5 py-1.5 font-mono text-[11px] text-[#9aa2b1]">
-                  No external verification URL attached
-                </p>
+                {certificate.verifyUrl ? (
+                  <a
+                    href={certificate.verifyUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="mt-5 inline-flex items-center gap-2 rounded-full border border-[#38e1ff]/45 bg-[#38e1ff]/12 px-5 py-2 text-xs font-medium text-[#dff6fb] transition-colors hover:bg-[#38e1ff]/22"
+                  >
+                    <ShieldCheck className="h-4 w-4" />
+                    <span>Open Official Verification Link</span>
+                    <ExternalLink className="h-3.5 w-3.5" />
+                  </a>
+                ) : (
+                  <p className="mt-4 inline-flex items-center gap-2 rounded-full border border-[#f4f1ea]/12 bg-[#f4f1ea]/[0.04] px-3.5 py-1.5 font-mono text-[11px] text-[#9aa2b1]">
+                    No external verification URL attached
+                  </p>
+                )}
               </div>
             )}
           </div>
