@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #060709;
+  --color-charcoal: #0b0d12;
+  --color-graphite: #12161f;
+  --color-paper: #f4f1ea;
+  --color-mist: #9aa2b1;
+  --color-ash: #6b7280;
+  --color-cyan-signal: #38e1ff;
+  --color-blue-muted: #6ea8fe;
+
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Instrument Serif", Georgia, Cambria, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #060709;
+    color: #f4f1ea;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: #060709;
+    color: #f4f1ea;
+    overflow-x: hidden;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: rgba(56, 225, 255, 0.24);
+    color: #f4f1ea;
+  }
+
+  :focus-visible {
+    outline: 1.5px solid #38e1ff;
+    outline-offset: 3px;
+  }
+
+  section[id],
+  div[id="certifications"],
+  div[id="hackathons"] {
+    scroll-margin-top: 88px;
+  }
+}
+
+/* Custom subtle film grain overlay (pure CSS SVG noise, ultra-light) */
+.noise-overlay {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  opacity: 0.028;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Hairline architectural grid background */
+.editorial-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(244, 241, 234, 0.032) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(244, 241, 234, 0.032) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+/* Glass surface — used sparingly for nav and floating overlays */
+.glass-nav {
+  background: rgba(7, 9, 14, 0.88);
+  backdrop-filter: blur(22px) saturate(150%);
+  -webkit-backdrop-filter: blur(22px) saturate(150%);
+  border: 1px solid rgba(244, 241, 234, 0.11);
+}
+
+/* Subtle metallic text sheen for display statements */
+.text-editorial-gradient {
+  background: linear-gradient(120deg, #f4f1ea 0%, #f4f1ea 55%, #8fdcf0 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Art-directed portrait treatment */
+.portrait-stage {
+  background:
+    radial-gradient(circle at 50% 28%, rgba(56, 225, 255, 0.16), transparent 62%),
+    linear-gradient(180deg, #1b222e 0%, #0f131a 68%, #090b10 100%);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #060709;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(244, 241, 234, 0.16);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(56, 225, 255, 0.45);
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.reduced-motion *,
+.reduced-motion *::before,
+.reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
