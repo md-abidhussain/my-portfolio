@@ -65,13 +65,15 @@ export function HeroSection({ reduced }) {
         <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
           {/* Left editorial headline */}
           <motion.div style={{ y: copyY }} className="hero-content lg:col-span-7">
-            <p className="mb-5 font-mono text-[12px] uppercase tracking-[0.26em] text-[#ff9f43]">
+            <p className="mb-5 font-mono text-[12px] uppercase tracking-[0.26em] text-[#38e1ff]">
               {profile.role}
             </p>
 
-            <h1 className="text-[clamp(3.1rem,7.2vw,6.2rem)] font-medium leading-[0.98] tracking-[-0.04em]">
+            <h1 className="text-[clamp(3.1rem,7.2vw,6.2rem)] font-medium leading-[0.95] tracking-[-0.04em] text-[#f4f1ea]">
               <span className="block">Mohd Abid</span>
-              <span className="mt-1 block font-serif italic font-normal">Hussain.</span>
+              <span className="mt-1 block font-serif italic font-normal text-editorial-gradient">
+                Hussain.
+              </span>
             </h1>
 
             <motion.p
